@@ -6,4 +6,4 @@ After that you can drag or copy the dll file into your Projects folder.
 To complete the installation:
  - right click on dependencies in Visual Studio
  - add dependency
- - press search and locate the dll file in your projects folder and there you have it
+ - press search and locate the `.dll` file in your projects folder and there you have it
